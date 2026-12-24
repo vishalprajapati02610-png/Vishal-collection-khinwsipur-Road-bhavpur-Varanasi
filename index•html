@@ -4,70 +4,93 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>विशाल कलेक्शन</title>
+<title>विशाल कलेक्शन वाराणसी</title>
 <style>
+* {box-sizing:border-box}
 body {
-  font-family: Arial, sans-serif;
-  background: #fff8ed;
-  text-align: center;
-  padding: 15px;
+  margin:0;
+  padding:20px;
+  font-family:Arial,sans-serif;
+  background:#fff5f5;
+  text-align:center;
+  color:#442222;
 }
-h1 { color: #a00000; }
-p { color: #444; }
+header {
+  background:linear-gradient(135deg,#8b0000,#d99b35);
+  color:white;
+  padding:28px 12px;
+  border-radius:15px;
+}
+h1 {font-size:30px;margin:5px}
+header p {font-size:19px}
+h2 {color:#9b1010;margin-top:28px}
 .menu {
-  display: block;
-  background: #a00000;
-  color: white;
-  padding: 16px;
-  margin: 12px auto;
-  max-width: 400px;
-  border-radius: 10px;
-  text-decoration: none;
-  font-size: 19px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  max-width:500px;
+  margin:20px auto;
+}
+.menu a {
+  background:white;
+  color:#8b0000;
+  text-decoration:none;
+  border:2px solid #d9a441;
+  border-radius:12px;
+  padding:20px 5px;
+  font-size:17px;
+  font-weight:bold;
+}
+.menu a:active {background:#ffe4c4}
+footer {
+  margin-top:25px;
+  padding:15px;
+  background:#8b0000;
+  color:white;
+  border-radius:12px;
 }
 </style>
 </head>
 <body>
 
-<h1>🙏 नमस्ते 🙏</h1>
-<h1>विशाल कलेक्शन में आपका स्वागत है</h1>
+<header>
+<h1>VISHAL COLLECTION</h1>
+<p>ॐ नमः शिवाय</p>
+<p>आपका स्वागत है विशाल कलेक्शन में</p>
+</header>
 
-<p>कृपया अपनी पसंद की जानकारी चुनें</p>
+<h2>आप क्या देखना चाहते हैं?</h2>
+<p>नीचे अपनी पसंद का विकल्प चुनें।</p>
 
-<a class="menu" href="https://wa.me/919196374643?text=मुझे%20साड़ी%20की%20जानकारी%20चाहिए">
-साड़ी
-</a>
+<div class="menu">
+<a href="#" onclick="choose('साड़ी');return false;">🥻 साड़ी</a>
+<a href="#" onclick="choose('सूट');return false;">👗 सूट</a>
+<a href="#" onclick="choose('लहंगा और कुर्ती');return false;">👘 लहंगा और कुर्ती</a>
+<a href="#" onclick="choose('शर्ट');return false;">👔 शर्ट</a>
+<a href="#" onclick="choose('पैंट');return false;">👖 पैंट</a>
+<a href="#" onclick="choose('टी-शर्ट और जींस');return false;">👕 टी-शर्ट और जींस</a>
+<a href="#" onclick="choose('बच्चों के कपड़े');return false;">🧒 बच्चों के कपड़े</a>
+<a href="#" onclick="choose('अन्य जानकारी');return false;">🏬 अन्य जानकारी</a>
+</div>
 
-<a class="menu" href="https://wa.me/919196374643?text=मुझे%20सेट%20वाला%20सूट%20चाहिए">
-सेट वाला सूट
-</a>
+<footer>
+<p>विशाल कलेक्शन</p>
+<p>खेवाशीपुर, भौपुर रोड, वाराणसी</p>
+<p>समय: सुबह 7 बजे से रात 8 बजे तक</p>
+</footer>
 
-<a class="menu" href="https://wa.me/919196374643?text=मुझे%20शर्ट%20की%20जानकारी%20चाहिए">
-शर्ट
-</a>
-
-<a class="menu" href="https://wa.me/919196374643?text=मुझे%20पैंट%20की%20जानकारी%20चाहिए">
-पैंट
-</a>
-
-<a class="menu" href="https://wa.me/919196374643?text=मुझे%20टी-शर्ट%20की%20जानकारी%20चाहिए">
-टी-शर्ट
-</a>
-
-<a class="menu" href="https://wa.me/919196374643?text=मुझे%20जींस%20की%20जानकारी%20चाहिए">
-जींस
-</a>
-
-<a class="menu" href="https://wa.me/919196374643?text=मुझे%20बच्चों%20के%20कपड़ों%20की%20जानकारी%20चाहिए">
-बच्चों के कपड़े
-</a>
-
-<a class="menu" href="https://wa.me/919196374643?text=मुझे%20दुकान%20की%20अन्य%20जानकारी%20चाहिए">
-दुकान की अन्य जानकारी
-</a>
-
-<p>विशाल कलेक्शन, वाराणसी</p>
+<script>
+function choose(item) {
+  const phone = "9196374643";
+  const message = "नमस्ते विशाल कलेक्शन! मुझे " + item + " की जानकारी चाहिए।";
+  window.open(
+    "https://wa.me/91" + phone + "?text=" + encodeURIComponent(message),
+    "_blank"
+  );
+}
+</script>
 
 </body>
 </html>
+
 
